@@ -21,7 +21,6 @@ Eight more products are part of the platform and their repositories are not publ
 - [loop-cli](https://github.com/getloopscale/loop-cli): the `loopscale` command line.
 - [builder](https://github.com/getloopscale/builder): detects the language and framework of a project and produces a container image with BuildKit.
 - [stacks](https://github.com/getloopscale/stacks): scaffolds a project that is ready to deploy.
-- [status](https://github.com/getloopscale/status): the public status page.
 
 ## Start
 
