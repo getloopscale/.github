@@ -26,4 +26,4 @@ Eight more products are part of the platform and their repositories are not publ
 npm install -g @getloopscale/cli
 ```
 
-Describe your services in a `loopscale.yaml` file and push. An agent is one more service in your repository, built from a Dockerfile or a buildpack.
+Describe your services in a `loopscale.yaml` file and push. An agent is one more service in your repository. Each service declares its `runtime` (`node` or `python`) and its `start` command, and the platform writes the Dockerfile.
